@@ -1,0 +1,8 @@
+{
+  "name": "Taquería el Tacostado",
+  "description": "Sitio web para Taquería el Tacostado con vistas de Cliente (menú y pedidos), Empleado (preparación de órdenes) y Administrador (gestión de catálogo y personal).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
